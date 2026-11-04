@@ -1,32 +1,41 @@
 .technologies-container {
-    background-color: #fff;
-
+  background-color: #fff;
+  justify-content: center;
+  display: flex;
 }
 
 .technologies h2 {
-    color: #0F172B;
+  color: #0f172b;
 }
 .technologies p {
-    color: #45556C;
+  color: #45556c;
 }
 
 .tech-head {
-    display: flex;
-    flex-direction: column;
-   align-items: center;
-    gap: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
 }
 
-
 .technologies {
-    display: flex;
-    align-items: center;
-    flex-direction: column;
-    gap: 64px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 64px;
+  box-sizing: border-box;
+  max-width: 1280px;
+  width: 100%;
 }
 
 .tech-butt {
-    display: flex;
-    flex-direction: row;
-    gap: 16px;
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  max-width: 1280px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+.tech {
+  flex: 1;
 }

@@ -25,9 +25,10 @@ function App() {
         <Review />
         <Partnership />
       </main>
-      <Footer/>
+      <Footer />
     </>
   );
 }
 
 export default App;
+//npm run dev -- --host 127.0.0.1

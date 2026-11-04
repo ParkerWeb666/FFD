@@ -17,26 +17,24 @@ function Start() {
     },
   };
   return (
-    <div className="container" id="start">
+    <div className="container-start" id="start">
       <section className="start">
         <div className="glare1"></div>
         <div className="glare2"></div>
         <div className="glare3"></div>
         <FloatingCode />
         <div className="left-side">
-          <h1>
-            Превращаю <br />
-            идеи в
-          </h1>
-          <motion.h1
-            className="gradient-text"
-            animate={{ backgroundPosition: ["0% 50%", "300% 50%"] }}
-            transition={{ repeat: Infinity, duration: 20, ease: "linear" }}
-          >
-            цифровые <br />
-            шедевры
-          </motion.h1>
+          <div className="h1-container">
+            <h1>Превращаю идеи в</h1>
 
+            <motion.h1
+              className="gradient-text"
+              animate={{ backgroundPosition: ["0% 50%", "300% 50%"] }}
+              transition={{ repeat: Infinity, duration: 20, ease: "linear" }}
+            >
+              цифровые шедевры
+            </motion.h1>
+          </div>
           <p className="start-description">
             Frontend разработчик с опытом создания быстрых,
             <br />
@@ -61,7 +59,7 @@ function Start() {
               Начать проект
             </motion.button>
             <motion.button
-            onClick={() =>
+              onClick={() =>
                 document
                   .getElementById("portfolio")
                   .scrollIntoView({ behavior: "smooth" })
@@ -108,6 +106,7 @@ function Start() {
                 </div>
 
                 <SyntaxHighlighter
+                className="console-text"
                   variants={{
                     hidden: { scale: 0 },
                     visible: { scale: 1 },

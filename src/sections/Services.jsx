@@ -69,7 +69,6 @@ useEffect(() => {
             />
           ))}
         </motion.div>
-        {console.log(activeItem)}
         <InfoPopup card={activeItem} onClose={() => setActiveItem(null)} />
       </section>
     </div>

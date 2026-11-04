@@ -19,7 +19,7 @@ export default function Tech({ title, bg }) {
           repeatType: "loop",
         }
       }}
-      whileTap={{ scale: 1 }}
+      whileTap={{ scale: 0.95 }}
     >
       <a>{title}</a>
     </motion.div>

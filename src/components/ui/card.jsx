@@ -11,7 +11,7 @@ export default function Card({ title, description, image, bg, cardBg, onClick })
         hidden: { visibility: "hidden", y: 50 },
         visible: { visibility: "visible", y: 0 },
       }}
-      // transition={{ duration: 0.4 }}
+      transition={{ duration: 0.4 }}
       whileHover={{
         translateY: -10,
         boxShadow: "0px 5px 30px rgba(0, 0, 0, 0.5)"
