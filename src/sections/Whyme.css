@@ -37,7 +37,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
-  width: 1280px;
+  max-width: 1280px;
   align-items: center;
   justify-content: center;
   margin-bottom: 80px;
@@ -63,4 +63,19 @@
   bottom: 5%;
   filter: blur(100px);
   z-index: 1;
+}
+@media (max-width: 1200px) {
+  .whyme-container {
+    padding: 0 32px;
+  }
+
+  .benefit {
+    max-width: 342px;
+  }
+}
+
+@media (max-width: 768px) {
+  .back-glare1, .back-glare2 {
+    display: none;
+  } 
 }

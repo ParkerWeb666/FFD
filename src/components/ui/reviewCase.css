@@ -1,7 +1,7 @@
 .review-case {
     display: flex;
     flex-direction: column;
-    width: 358px;
+    max-width: 358px;
     max-height: 400px;
     border-radius: 14px;
     border: 2px #314158 solid ;
@@ -60,4 +60,10 @@
 .stars {
     display: flex;
     flex-direction: row;
+}
+
+@media (max-width: 1200px) {
+  .review-case {
+    max-width: 342px;
+  }
 }

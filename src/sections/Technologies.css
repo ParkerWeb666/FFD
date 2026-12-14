@@ -39,3 +39,9 @@
 .tech {
   flex: 1;
 }
+
+@media (max-width: 1200px) {
+  .technologies-container {
+    padding: 0 32px;
+  }
+}

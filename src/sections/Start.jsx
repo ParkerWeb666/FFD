@@ -36,11 +36,9 @@ function Start() {
             </motion.h1>
           </div>
           <p className="start-description">
-            Frontend разработчик с опытом создания быстрых,
-            <br />
-            красивых и удобных интерфейсов. Специализируюсь на
-            <br />
-            React, TypeScript и современных технологиях.
+            Frontend разработчик с опытом создания быстрых, красивых и удобных
+            интерфейсов. Специализируюсь на React, TypeScript и современных
+            технологиях.
           </p>
           <div className="start-buttons">
             <motion.button
@@ -106,7 +104,7 @@ function Start() {
                 </div>
 
                 <SyntaxHighlighter
-                className="console-text"
+                  className="console-text"
                   variants={{
                     hidden: { scale: 0 },
                     visible: { scale: 1 },

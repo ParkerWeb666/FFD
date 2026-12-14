@@ -11,8 +11,9 @@
   align-items: center;
   gap: 64px;
   overflow-y: hidden;
-  width: 1280px;
+  max-width: 1280px;
   margin-bottom: 80px;
+  padding: 0 32px;
 }
 .partnership h2 {
   color: #f8f9fb;
@@ -32,6 +33,7 @@
   display: flex;
   flex-direction: row;
   gap: 36px;
+  justify-content: space-between;
 }
 
 .partnership-form {
@@ -80,7 +82,7 @@
 }
 
 .mail-card {
-  width: 275px;
+  max-width: 275px;
   height: 171px;
   border-radius: 14px;
   border: #314158 1px solid;
@@ -117,8 +119,8 @@
 }
 
 .time-card {
-  width: 275px;
-  height: 291px;
+  max-width: 275px;
+  max-height: 291px;
   background: linear-gradient(
     135deg,
     rgba(28, 57, 142, 0.3),
@@ -152,11 +154,11 @@
 
 .time-card h4 {
   color: #f8f9fb;
-  font-size: 17.7px;
+  font-size: 14px;
   font-weight: bold;
 }
 .time-card p {
-  font-size: 15px;
+  font-size: 13px;
   color: #cad5e2;
 }
 
@@ -239,3 +241,31 @@ width: 16px;
   opacity: 0.7;
   cursor: not-allowed;
 }
+
+@media (max-width: 1200px) {
+  .partnership-form {
+    max-width: 442px;
+   
+  }
+}
+@media (max-width: 768px) {
+  .partnership-container{
+    max-width: 100%;
+    padding: 0 20px;
+    overflow-x: hidden;
+  }
+  .partnership-blocks {
+    flex-direction: column;
+   
+  }
+  .partnership-form {
+    max-width: 335px;
+   
+  }
+  .partnership h2 {
+ text-align: center;
+}
+}
+
+
+

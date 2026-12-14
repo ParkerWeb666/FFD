@@ -91,7 +91,7 @@ function Partnership() {
                 <p>Расскажите о проекте</p>
                 <motion.textarea
                   className="description-area"
-                  rows={3}
+                  rows={5}
                   name="message"
                   required
                 ></motion.textarea>

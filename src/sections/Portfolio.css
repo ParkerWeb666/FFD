@@ -40,3 +40,8 @@ margin-bottom: 80px;
   justify-content: center;
   gap: 32px;
 }
+@media (max-width: 1200px) {
+  .portfolio-container {
+    /* padding: 0 32px; */
+  }
+}
